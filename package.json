@@ -1,0 +1,79 @@
+{
+  "name": "bmgorocookies",
+  "version": "1.0.0",
+  "main": "expo-router/entry",
+  "private": true,
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "deploy": "npx expo export -p web && npx eas-cli@latest deploy"
+  },
+  "dependencies": {
+    "@react-native-async-storage/async-storage": "2.1.2",
+    "@react-native-community/datetimepicker": "8.4.1",
+    "@react-native-masked-view/masked-view": "0.3.2",
+    "@react-native-picker/picker": "2.11.1",
+    "axios": "^1.10.0",
+    "base-64": "^1.0.0",
+    "expo": "54",
+    "expo-clipboard": "^7.1.5",
+    "expo-constants": "17.1.7",
+    "expo-file-system": "18.1.11",
+    "expo-image-picker": "~16.1.4",
+    "expo-linear-gradient": "~14.1.5",
+    "expo-linking": "7.1.7",
+    "expo-print": "~14.1.4",
+    "expo-router": "~5.1.6",
+    "expo-secure-store": "~14.2.4",
+    "expo-sharing": "~13.1.5",
+    "expo-splash-screen": "0.30.10",
+    "expo-status-bar": "~2.2.3",
+    "nativewind": "^4.1.23",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "react-native": "0.79.5",
+    "react-native-chart-kit": "^6.12.0",
+    "react-native-fs": "^2.20.0",
+    "react-native-gesture-handler": "~2.24.0",
+    "react-native-html-to-pdf": "^0.12.0",
+    "react-native-linear-gradient": "^2.8.3",
+    "react-native-pager-view": "6.7.1",
+    "react-native-paper": "^5.14.5",
+    "react-native-reanimated": "~4.1.0",
+    "react-native-safe-area-context": "5.4.0",
+    "react-native-screens": "~4.11.1",
+    "react-native-share": "^12.0.11",
+    "react-native-svg": "15.11.2",
+    "react-native-tab-view": "^4.1.2",
+    "react-native-uuid": "^2.0.3",
+    "react-native-web": "^0.20.0",
+    "recharts": "^2.15.4",
+    "tailwindcss": "^3.4.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.0",
+    "@types/react": "~19.0.10",
+    "react-native-make": "^1.0.1",
+    "typescript": "~5.8.3"
+  },
+  "resolutions": {
+    "react-native-svg": "15.11.2"
+  },
+  "expo": {
+    "router": {
+      "root": "src/app"
+    },
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "react-native-fs",
+          "react-native-html-to-pdf",
+          "react-native-chart-kit"
+        ],
+        "listUnknownPackages": false
+      }
+    }
+  }
+}
